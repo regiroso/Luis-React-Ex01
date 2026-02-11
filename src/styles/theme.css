@@ -1,0 +1,16 @@
+:root{
+    --cor-fundo-principal: #0a0a0a;
+    --cor-fundo-cartao: #1a1a1a;
+    --cor-texto: #f0f0f0;
+    --cor-degrade-inicio: #8b5cf6;
+    --cor-degrade-fim: #10b981;
+
+    --borda-arredondada: 8px;
+    --borda-mais-arredondada: 24px;
+    --espessamento: 16px;
+
+    --transicao-velocidade: 0.3s;
+    --curva-animacao: ease-in-out;
+
+}
+
